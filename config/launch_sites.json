@@ -1,0 +1,26 @@
+{
+  "JQ": {
+    "lat_deg": 40.96,
+    "lon_deg": 100.29,
+    "max_launches": 30,
+    "min_interval_days": 5
+  },
+  "TY": {
+    "lat_deg": 38.84,
+    "lon_deg": 111.61,
+    "max_launches": 30,
+    "min_interval_days": 5
+  },
+  "XC": {
+    "lat_deg": 28.25,
+    "lon_deg": 102.02,
+    "max_launches": 20,
+    "min_interval_days": 7
+  },
+  "WC": {
+    "lat_deg": 19.61,
+    "lon_deg": 110.95,
+    "max_launches": 20,
+    "min_interval_days": 7
+  }
+}
