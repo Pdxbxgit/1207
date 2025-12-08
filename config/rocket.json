@@ -1,0 +1,5 @@
+{
+  "payload_at_200km_kg": 18500.0,
+  "payload_slope_kg_per_km": -4.5,
+  "launch_fixed_cost_musd": 50.0
+}

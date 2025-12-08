@@ -1,0 +1,13 @@
+{
+  "mu_km3_s2": 398600.4418,
+  "R_e_km": 6378.137,
+  "J2": 0.00108263,
+  "g0_m_s2": 9.80665,
+  "inclination_deg": 53.0,
+  "h_work_km": 550.0,
+  "num_planes": 72,
+  "sats_per_plane": 22,
+  "total_sats": 1584,
+  "mission_days": 1095,
+  "time_step_days": 1
+}
